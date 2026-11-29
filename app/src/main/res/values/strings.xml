@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">FocusGuard</string>
+    <string name="accessibility_desc">Blocks YouTube Shorts, Instagram Reels, Snapchat Spotlight, Spotify Clips, Facebook Reels, and Vidmate short videos. Local gallery videos and standard playback remain untouched.</string>
+</resources>
